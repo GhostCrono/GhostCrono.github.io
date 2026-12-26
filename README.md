@@ -1,2 +1,2 @@
 # GhostCrono.github.io
-Floraforma privacy policy
+Privacy and support pages for Floraforma and Vectorbound
